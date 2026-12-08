@@ -11,7 +11,7 @@ A small web page where you choose a movie and tap seats to book them. Every time
 - Click a free seat to select it
 - Press "Book Selected Seats" to confirm
 
-🟧 Orange seats are already booked.
+🟧 RED seats are already booked.
 
 🧰 Built With
 
